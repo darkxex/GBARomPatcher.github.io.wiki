@@ -1,5 +1,3 @@
-# Documentación Completa de Parcheos SRAM y Batería
-
 ## Tabla de Contenidos
 1. [Introducción](#introducción)
 2. [Parcheo SRAM](#parcheo-sram)
